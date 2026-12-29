@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request More Info | Let's Go Sri Lanka</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header>
+        <h1>Request More Info</h1>
+        <p>Let&#x27;s Go Sri Lanka</p>
+    </header>
+
+    <main>
+        <section class="details">
+            <h2>Request Information</h2>
+            <p>Fill in the form below to practise using the request form.</p>
+
+            <form class="request-form">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <label for="place">Sacred Place</label>
+                <select id="place" name="place" required>
+                    <option value="">Select a place</option>
+                    <option value="srimahabodhi">Jaya Sri Maha Bodhi</option>
+                    <option value="ruwanwelisaya">Ruwanwelisaya</option>
+                    <option value="thuparamaya">Thuparamaya</option>
+                    <option value="lovamahapaya">Lovamahapaya</option>
+                    <option value="abhayagiriya">Abhayagiriya</option>
+                    <option value="jetavanaramaya">Jetavanaramaya</option>
+                    <option value="mirisawetiya">Mirisawetiya</option>
+                    <option value="lankarama">Lankarama</option>
+                </select>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="What would you like to know?" required></textarea>
+                <center>
+                <button type="submit" disabled>Submit</button>
+                </center>
+            </form>
+        </section>
+
+        <div class="services">
+            <a href="index.html">Back to Home</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>Tourism information: <a href="tel:1912">1912</a> (Sri Lanka)</p>
+        <hr>
+        <p><strong>Let's Go Sri Lanka</strong></p>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+</html>
